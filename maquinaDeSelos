@@ -1,0 +1,58 @@
+cmake_minimum_required(VERSION 4.0)
+project(maquinaDeSelos)
+
+set(CMAKE_CXX_STANDARD 20)
+
+add_executable(untitled main.cpp)
+
+#include <iostream>
+#include <locale.h>
+using namespace std;
+
+int main() {
+    setlocale(LC_ALL, "Portuguese");
+
+    int euros = 0, s3 = 0, s5 = 0;
+    int resto = 0;
+    int quociente = 0;
+
+    cout << "Introduza euros: ";
+    cin >> euros;
+    cout << "\n";
+
+    if (euros >= 8) {
+        quociente = euros / 5;
+        resto = euros % 5;
+
+        switch (resto) {
+            case 0:
+                s5 = quociente;
+                s3 = 0;
+                break;
+            case 1:
+                s5 = quociente - 1;
+                s3 = 2;
+                break;
+            case 2:
+                s5 = quociente - 2;
+                s3 = 4;
+                break;
+            case 3:
+                s5 = quociente;
+                s3 = 1;
+                break;
+            case 4:
+                s5 = quociente - 1;
+                s3 = 3;
+                break;
+        }
+
+        cout << "Número de senhas 5: " << s5 << "\n";
+        cout << "Número de senhas 3: " << s3 << "\n";
+
+    } else {
+        cout << "Devolver quantia\n";
+    }
+
+    return 0;
+}
