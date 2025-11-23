@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1763917841 source:c:\users\tomas\desktop\tomas licenciatura\1ºsemestre\icc - introdução à ciência dos computadores\exercicios\todosexercicios19\main.cpp
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<locale.h>
+	<iostream>
+	<windows.h>
+	<conio.h>
+
